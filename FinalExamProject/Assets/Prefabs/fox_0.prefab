@@ -140,11 +140,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 8094411065997429007}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9e0a7b5c601e30c41a2d5e43426a658b, type: 3}
+  m_Script: {fileID: 11500000, guid: d9d422a4540d50b49b46ab061277ad6e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Fox
   walkSpeed: 1.5
-  fleeSpeed: 4
+  fleeSpeed: 4.5
+  acceleration: 10
   spriteFacesLeft: 0
   fleeDuration: 4
-  deathDuration: 1.5
+  deathDuration: 1.6

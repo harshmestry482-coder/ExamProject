@@ -15,6 +15,11 @@ public class GameManager : MonoBehaviour
 
     void Start()
     {
+        // The wolf must only exist after the button is clicked. If a Wolf was left in the
+        // scene by mistake, hide it.
+        foreach (Wolf stray in FindObjectsByType<Wolf>(FindObjectsSortMode.None))
+            stray.gameObject.SetActive(false);
+
         for (int i = 0; i < deerCount; i++) factory.CreateAtRandomPosition(AnimalType.Deer);
         for (int i = 0; i < foxCount; i++)  factory.CreateAtRandomPosition(AnimalType.Fox);
 
@@ -26,7 +31,7 @@ public class GameManager : MonoBehaviour
         if (spawnWolfButton != null) spawnWolfButton.onClick.RemoveListener(SpawnWolf);
     }
 
-    // The wolf only ever appears when the player clicks the button.
+    // The wolf appears ONCE, only when the player clicks the button, and stays afterwards.
     public void SpawnWolf()
     {
         if (wolfSpawned) return;

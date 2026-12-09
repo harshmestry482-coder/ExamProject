@@ -103,14 +103,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 9020294265515457051}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 71fa4c2240d84d4408486cfc7cd37f8a, type: 3}
+  m_Script: {fileID: 11500000, guid: 1070586aac470c543b54cb8b531fd87d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Deer
   walkSpeed: 1.5
-  fleeSpeed: 4
+  fleeSpeed: 4.5
+  acceleration: 10
   spriteFacesLeft: 0
   fleeDuration: 4
-  deathDuration: 1.5
+  deathDuration: 1.6
 --- !u!70 &1527476010363443048
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -145,6 +146,6 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.75}
-  m_Size: {x: 1.73, y: 1.5}
+  m_Offset: {x: -0.087964654, y: 0.80318785}
+  m_Size: {x: 1.5540707, y: 1.6236243}
   m_Direction: 0

@@ -103,16 +103,20 @@ MonoBehaviour:
   m_GameObject: {fileID: 2586937834840666667}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cbf17d2efe38b1144a6929a05f2de416, type: 3}
+  m_Script: {fileID: 11500000, guid: 3c4c0f61d4772f3418355ac62c701bcb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Wolf
   walkSpeed: 1.5
-  fleeSpeed: 4
+  fleeSpeed: 4.5
+  acceleration: 10
   spriteFacesLeft: 0
   fleeDuration: 4
-  deathDuration: 1.5
-  chaseSpeed: 5
-  catchDistance: 0.7
+  deathDuration: 1.6
+  chaseSpeed: 5.5
+  chaseAcceleration: 9
+  pounceDistance: 2.2
+  pounceDuration: 0.35
+  appearPause: 1
 --- !u!70 &3347086432226121699
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
