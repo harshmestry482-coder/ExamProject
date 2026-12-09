@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: wolf_grey_run_se
+  serializedVersion: 7
+  m_Legacy: 0
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves: []
+  m_PPtrCurves:
+  - serializedVersion: 2
+    curve:
+    - time: 0
+      value: {fileID: 3730450952839517, guid: 8d0d2537f05288d1f2e92be78a261bfb, type: 3}
+    - time: 0.1
+      value: {fileID: 3732250560914160, guid: 8d0d2537f05288d1f2e92be78a261bfb, type: 3}
+    - time: 0.2
+      value: {fileID: 3726851803800707, guid: 8d0d2537f05288d1f2e92be78a261bfb, type: 3}
+    - time: 0.3
+      value: {fileID: 3728651411875350, guid: 8d0d2537f05288d1f2e92be78a261bfb, type: 3}
+    - time: 0.4
+      value: {fileID: 3723252520540945, guid: 8d0d2537f05288d1f2e92be78a261bfb, type: 3}
+    - time: 0.5
+      value: {fileID: 3725052128615588, guid: 8d0d2537f05288d1f2e92be78a261bfb, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    flags: 0
+  - serializedVersion: 2
+    curve:
+    - time: 0
+      value: {fileID: 2243359493225914, guid: 5027398b57b9fd015336b4bb96574b4f, type: 3}
+    - time: 0.1
+      value: {fileID: 2241559885151271, guid: 5027398b57b9fd015336b4bb96574b4f, type: 3}
+    - time: 0.2
+      value: {fileID: 2246958642264724, guid: 5027398b57b9fd015336b4bb96574b4f, type: 3}
+    - time: 0.3
+      value: {fileID: 2245159034190081, guid: 5027398b57b9fd015336b4bb96574b4f, type: 3}
+    - time: 0.4
+      value: {fileID: 2236161195148294, guid: 5027398b57b9fd015336b4bb96574b4f, type: 3}
+    - time: 0.5
+      value: {fileID: 2234361587073651, guid: 5027398b57b9fd015336b4bb96574b4f, type: 3}
+    attribute: m_Sprite
+    path: Shadow
+    classID: 212
+    flags: 0
+  m_SampleRate: 10
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 0.6
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 1
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []

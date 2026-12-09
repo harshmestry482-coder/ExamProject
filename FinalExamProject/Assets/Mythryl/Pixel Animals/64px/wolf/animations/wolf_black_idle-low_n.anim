@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: wolf_black_idle-low_n
+  serializedVersion: 7
+  m_Legacy: 0
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves: []
+  m_PPtrCurves:
+  - serializedVersion: 2
+    curve:
+    - time: 0
+      value: {fileID: 2097927735062196, guid: 7b7781e073bd26c21dae8cb028d53894, type: 3}
+    - time: 0.1
+      value: {fileID: 2096128126987553, guid: 7b7781e073bd26c21dae8cb028d53894, type: 3}
+    - time: 0.2
+      value: {fileID: 2094328586023386, guid: 7b7781e073bd26c21dae8cb028d53894, type: 3}
+    - time: 0.3
+      value: {fileID: 2092528977948743, guid: 7b7781e073bd26c21dae8cb028d53894, type: 3}
+    - time: 0.4
+      value: {fileID: 2105126167360768, guid: 7b7781e073bd26c21dae8cb028d53894, type: 3}
+    - time: 0.5
+      value: {fileID: 2103326559286125, guid: 7b7781e073bd26c21dae8cb028d53894, type: 3}
+    - time: 0.6
+      value: {fileID: 2101527018321958, guid: 7b7781e073bd26c21dae8cb028d53894, type: 3}
+    - time: 0.7
+      value: {fileID: 2099727410247315, guid: 7b7781e073bd26c21dae8cb028d53894, type: 3}
+    - time: 0.8
+      value: {fileID: 2112324599659340, guid: 7b7781e073bd26c21dae8cb028d53894, type: 3}
+    - time: 0.9
+      value: {fileID: 2110524991584697, guid: 7b7781e073bd26c21dae8cb028d53894, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    flags: 0
+  - serializedVersion: 2
+    curve:
+    - time: 0
+      value: {fileID: 848802614026685, guid: 830c78363d7627bca021c7a6d9428dfa, type: 3}
+    - time: 0.1
+      value: {fileID: 850602222101328, guid: 830c78363d7627bca021c7a6d9428dfa, type: 3}
+    - time: 0.2
+      value: {fileID: 845203464987875, guid: 830c78363d7627bca021c7a6d9428dfa, type: 3}
+    - time: 0.3
+      value: {fileID: 847003073062518, guid: 830c78363d7627bca021c7a6d9428dfa, type: 3}
+    - time: 0.4
+      value: {fileID: 841604181728113, guid: 830c78363d7627bca021c7a6d9428dfa, type: 3}
+    - time: 0.5
+      value: {fileID: 843403789802756, guid: 830c78363d7627bca021c7a6d9428dfa, type: 3}
+    - time: 0.6
+      value: {fileID: 838005032689303, guid: 830c78363d7627bca021c7a6d9428dfa, type: 3}
+    - time: 0.7
+      value: {fileID: 839804640763946, guid: 830c78363d7627bca021c7a6d9428dfa, type: 3}
+    - time: 0.8
+      value: {fileID: 834406017871445, guid: 830c78363d7627bca021c7a6d9428dfa, type: 3}
+    - time: 0.9
+      value: {fileID: 836205625946088, guid: 830c78363d7627bca021c7a6d9428dfa, type: 3}
+    attribute: m_Sprite
+    path: Shadow
+    classID: 212
+    flags: 0
+  m_SampleRate: 10
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 1
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []
